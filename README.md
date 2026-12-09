@@ -1,6 +1,6 @@
 # Habitastic
 
-A responsive habit-tracking app inspired allowing users to log daily habits and visualize their progress over time.
+A responsive habit-tracking app allowing users to log daily habits and visualize their progress over time.
 
 See it in action: [habitastic.onrender.com/](https://habitastic.onrender.com/)
 
